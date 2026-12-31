@@ -1,0 +1,16 @@
+# Day-3 version: runs on its own, no Eureka, no Config Server, no Redis yet.
+# Those get added later (days 7, 13). Use the same port/db naming as your other services.
+server:
+  port: 5003
+
+spring:
+  application:
+    name: airline-core-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/airline_core_db?createDatabaseIfNotExist=true
+    username: root
+    password: YOUR_MYSQL_PASSWORD
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
